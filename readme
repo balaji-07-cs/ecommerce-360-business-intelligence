@@ -1,27 +1,29 @@
-E-Commerce 360° Business Intelligence
+---
 
-Project Overview :
+## 📌 Project Progress
 
-An end-to-end retail and e-commerce data analytics
-project focused on business performance, customer
-intelligence, sales trends, and profitability analysis.
+| Phase | Description | Status |
+|---|---|---|
+| 1 | Project Setup & Dataset Collection | ✅ Completed |
+| 2 | Data Exploration & Quality Assessment | ✅ Completed |
+| 3 | Data Cleaning & Transformation | 🔄 Upcoming |
+| 4 | SQL Business Analysis | ⏳ Upcoming |
+| 5 | Python Exploratory Data Analysis | ⏳ Upcoming |
+| 6 | Power BI Dashboard Development | ⏳ Upcoming |
+| 7 | Business Insights & Recommendations | ⏳ Upcoming |
 
-Objectives :
+## 🛠️ Tools & Technologies
 
-- Analyze sales and revenue performance.
-- Understand customer purchasing behavior.
-- Identify profitable products and categories.
-- Evaluate regional business performance.
-- Develop interactive Power BI dashboards.
+- Microsoft Excel – Data Exploration and Quality Assessment
+- SQL – Business Analysis
+- Python – Exploratory Data Analysis
+- Power BI – Interactive Dashboards
+- Git & GitHub – Version Control and Project Documentation
 
-Tools & Technologies :
+## 📊 Current Dataset
 
-- Excel
-- SQL
-- Python
-- Power BI
-- Git & GitHub
+**Source:** Olist Brazilian E-Commerce Public Dataset (Kaggle)
 
-Project Status :
-
-In Progress 🚀
+- 99,441 orders
+- 9 CSV datasets
+- Customer, seller, product, payment, review and delivery information
